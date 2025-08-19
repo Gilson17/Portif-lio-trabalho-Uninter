@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>
+     function enviar_formulario(){
+        const formulario = document.getElementById('formulario');
+        const formularioData = new FormData(formulario);
+        alert("Mensagem enviada !!");
+
+     }     
+</script>
+
+ <nav  >   
+     <ul class="menu">
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="formacao.html">Formação</a></li> 
+        <li><a href="portifolio.html">Portifólio</a></li> 
+        <li><a href="contato.html">Contatos</a></li> 
+    </ul>
+    </nav>   
+
+
+<h1 class="titulo">Entre em contato conosco</h1>
+
+<form id="formulario">
+    <p>Nome: <input type="text" name="nome" id="nome"></p>
+    <p>Email: <input type="text" name="email" id="email"></p>
+    <p class="mensagemT">Deixe uma mensagem aqui: </p>
+    <textarea name="mensagem" id="mensagem" rows="10" cols="50">Digite sua mensagem: </textarea> 
+    <br>
+    <input type="button" onclick="enviar_formulario()" value="Enviar">
+
+</form>
+
+</body>
+</html>

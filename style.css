@@ -1,0 +1,168 @@
+body{ 
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+     background-image: url(imagens/fundo.jpg); 
+     
+     
+     
+
+}
+
+p{
+    margin-left: 10px;
+    text-align: center, justify;  
+    color: white;
+    margin: 100px;
+    font-size: 30px;
+}
+
+
+li, a{
+    font-size: 20px;
+    color: white;
+    text-decoration: none
+}
+
+.menu{
+    display: flex;
+    justify-content: space-around;
+    background-color: #0059FF;
+    padding: 40px;
+    height: 30px;
+    margin-top: 0px;
+
+}
+
+.titulo{
+      
+      grid-column-start:1;
+      grid-column-end: 12;
+      background-color: #0059FF;
+      height: 40px;
+      margin-top: 0;
+      padding: 20px;
+      color: #080729;
+
+}
+
+
+
+ul{ 
+    list-style-type: none; 
+}
+
+
+
+h1{
+    text-align: center;
+}
+
+.secao1{
+    justify-content: space-around;
+   float: left;
+   background-color: #0059FF;
+   margin-left: 10px;
+   padding: 100px;
+   text-align: center;
+}
+.secao2{
+   justify-content: space-around;
+   float: right;
+   background-color: #0059FF;
+   margin-right: 10px;
+   padding: 100px;
+   text-align: center;
+}
+
+.hobbies, li{
+padding: 3px;
+margin-left: 5px;
+margin-bottom: 8px ;
+   
+}
+
+.hobbies{
+  padding: 30px;
+}
+
+.qualidades, li{
+padding: 3px;
+margin-left: 5px;
+margin-bottom: 8px ;
+   
+}
+
+.qualidades{
+   padding: 30px;
+
+}
+
+.T{
+   padding: 3px;
+   margin-left: 3px;
+   margin-top: 50px;
+
+}
+
+
+div{
+    display: flex;
+    justify-content: space-between;
+
+}
+   
+ .menu a:hover{
+     color: black;
+     background-color: white;
+     font-size: 35px;
+
+ }
+
+ a{font-size: 25px;
+
+
+ }
+
+ .link{text-decoration: underline;
+       text-decoration-color: red ;
+       text-align: center;
+      padding: 30px;
+    }
+       
+.link li:hover{background-color: #0059FF;
+
+
+}
+
+.link:visited{
+    text-decoration-color: greenyellow;
+    background-color: green;
+     
+    }
+
+
+.hobbies, li{
+     font-size: 25px;
+
+}
+.T{
+  font-size: 35px;
+
+}
+          
+ 
+
+ form{
+
+     text-align: center;
+
+ } 
+
+.mensagemT{
+      padding: 0px;
+      margin: 0px;
+      margin-bottom: 10px;
+
+}
+ 
