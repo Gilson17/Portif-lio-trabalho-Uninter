@@ -1,3 +1,5 @@
+
+/*junta todos os elementops para que possa estilizalos do meu jeito*/
 body{ 
      box-sizing: border-box;
      margin: 0;
@@ -9,6 +11,8 @@ body{
 
 }
 
+
+/*customiza os parágrafos*/
 p{
     margin-left: 10px;
     text-align: center, justify;  
@@ -17,13 +21,15 @@ p{
     font-size: 30px;
 }
 
-
+/*customiza os os links e os itens da lista*/
 li, a{
     font-size: 20px;
     color: white;
     text-decoration: none
 }
 
+
+/*customiza o menu*/
 .menu{
     display: flex;
     justify-content: space-around;
@@ -34,6 +40,7 @@ li, a{
 
 }
 
+/*customiza os títulos*/
 .titulo{
       
       grid-column-start:1;
@@ -47,17 +54,18 @@ li, a{
 }
 
 
-
+/*remove os marcadores das listas*/
 ul{ 
     list-style-type: none; 
 }
 
 
-
+/* alinha os títulos*/
 h1{
     text-align: center;
 }
 
+/*customiza a seção*/
 .secao1{
     justify-content: space-around;
    float: left;
@@ -66,6 +74,8 @@ h1{
    padding: 100px;
    text-align: center;
 }
+
+/*customiza a seção*/
 .secao2{
    justify-content: space-around;
    float: right;
@@ -75,6 +85,8 @@ h1{
    text-align: center;
 }
 
+
+/*ajusta as distâncias da lista hobbies*/
 .hobbies, li{
 padding: 3px;
 margin-left: 5px;
@@ -82,10 +94,12 @@ margin-bottom: 8px ;
    
 }
 
+/*ajusta os elementos dentro da lista hobbies*/
 .hobbies{
   padding: 30px;
 }
 
+/*ajusta as distâncias da lista qualidades*/
 .qualidades, li{
 padding: 3px;
 margin-left: 5px;
@@ -93,11 +107,13 @@ margin-bottom: 8px ;
    
 }
 
+/*ajusta os elementos dentro da lista qualidades*/
 .qualidades{
    padding: 30px;
 
 }
 
+/*modifica o posicionamento dos titulos da lista hobbies e qualidades*/
 .T{
    padding: 3px;
    margin-left: 3px;
@@ -106,63 +122,72 @@ margin-bottom: 8px ;
 }
 
 
+/* organiza os elementod dentro da div na pagina "sobre mim"*/
 div{
     display: flex;
     justify-content: space-between;
 
 }
    
- .menu a:hover{
+ 
+/*modifica os elementos do naegador quando o mouse passa sobre eles*/
+.menu a:hover{
      color: black;
      background-color: white;
      font-size: 35px;
 
  }
 
+ /*altera o tamanho das fontes dos links*/
  a{font-size: 25px;
 
 
  }
 
+ 
+ /*modifica os links da pagina portifólio*/
  .link{text-decoration: underline;
        text-decoration-color: red ;
        text-align: center;
       padding: 30px;
     }
        
+ /*modifica os links da pagina portifólio quando o mouse passa por cima deles*/   
 .link li:hover{background-color: #0059FF;
 
 
 }
 
-.link:visited{
-    text-decoration-color: greenyellow;
-    background-color: green;
-     
-    }
 
 
+/*altera tamanho dos itens da lista hobbies*/
 .hobbies, li{
      font-size: 25px;
 
 }
+
+/*altera os tamanhos do titulos das lista hobbies*/
 .T{
   font-size: 35px;
 
 }
           
  
-
+/*alinha o formulario*/
  form{
 
      text-align: center;
 
  } 
 
-.mensagemT{
+
+/*modifica os espaços da mesnagem do textarea*/
+ .mensagemT{
       padding: 0px;
       margin: 0px;
       margin-bottom: 10px;
 
 }
- 
+  
+
+
